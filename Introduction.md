@@ -1,0 +1,1 @@
+This project is meant to show the connection among joystick, emergency stop switch, and push button. I basically added several features such as LED lights and servo to make those functions visible.  
